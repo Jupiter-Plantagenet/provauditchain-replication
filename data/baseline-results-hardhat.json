@@ -1,0 +1,52 @@
+[
+  {
+    "cycle": 1,
+    "gasUsed": "46392",
+    "timeMs": 34
+  },
+  {
+    "cycle": 2,
+    "gasUsed": "46416",
+    "timeMs": 31
+  },
+  {
+    "cycle": 3,
+    "gasUsed": "46416",
+    "timeMs": 18
+  },
+  {
+    "cycle": 4,
+    "gasUsed": "46404",
+    "timeMs": 10
+  },
+  {
+    "cycle": 5,
+    "gasUsed": "46416",
+    "timeMs": 18
+  },
+  {
+    "cycle": 6,
+    "gasUsed": "46416",
+    "timeMs": 27
+  },
+  {
+    "cycle": 7,
+    "gasUsed": "46416",
+    "timeMs": 29
+  },
+  {
+    "cycle": 8,
+    "gasUsed": "46416",
+    "timeMs": 26
+  },
+  {
+    "cycle": 9,
+    "gasUsed": "46416",
+    "timeMs": 18
+  },
+  {
+    "cycle": 10,
+    "gasUsed": "46416",
+    "timeMs": 24
+  }
+]

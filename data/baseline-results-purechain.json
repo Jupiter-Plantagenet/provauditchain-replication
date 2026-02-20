@@ -1,0 +1,17 @@
+[
+  {
+    "cycle": 1,
+    "gasUsed": "44292",
+    "timeMs": 4231
+  },
+  {
+    "cycle": 2,
+    "gasUsed": "44316",
+    "timeMs": 4176
+  },
+  {
+    "cycle": 3,
+    "gasUsed": "44316",
+    "timeMs": 4218
+  }
+]

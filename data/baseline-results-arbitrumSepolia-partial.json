@@ -1,0 +1,2502 @@
+[
+  {
+    "cycle": 1,
+    "gasUsed": "65889",
+    "timeMs": 2844
+  },
+  {
+    "cycle": 2,
+    "gasUsed": "65809",
+    "timeMs": 2724
+  },
+  {
+    "cycle": 3,
+    "gasUsed": "65915",
+    "timeMs": 4787
+  },
+  {
+    "cycle": 4,
+    "gasUsed": "58762",
+    "timeMs": 2978
+  },
+  {
+    "cycle": 5,
+    "gasUsed": "58816",
+    "timeMs": 2704
+  },
+  {
+    "cycle": 6,
+    "gasUsed": "58816",
+    "timeMs": 3010
+  },
+  {
+    "cycle": 7,
+    "gasUsed": "58817",
+    "timeMs": 3114
+  },
+  {
+    "cycle": 8,
+    "gasUsed": "58814",
+    "timeMs": 2421
+  },
+  {
+    "cycle": 9,
+    "gasUsed": "58726",
+    "timeMs": 3075
+  },
+  {
+    "cycle": 10,
+    "gasUsed": "58817",
+    "timeMs": 2934
+  },
+  {
+    "cycle": 11,
+    "gasUsed": "58817",
+    "timeMs": 2900
+  },
+  {
+    "cycle": 12,
+    "gasUsed": "58620",
+    "timeMs": 2934
+  },
+  {
+    "cycle": 13,
+    "gasUsed": "58807",
+    "timeMs": 3172
+  },
+  {
+    "cycle": 14,
+    "gasUsed": "58816",
+    "timeMs": 7236
+  },
+  {
+    "cycle": 15,
+    "gasUsed": "58813",
+    "timeMs": 2822
+  },
+  {
+    "cycle": 16,
+    "gasUsed": "58780",
+    "timeMs": 2777
+  },
+  {
+    "cycle": 17,
+    "gasUsed": "58801",
+    "timeMs": 3123
+  },
+  {
+    "cycle": 18,
+    "gasUsed": "58817",
+    "timeMs": 2611
+  },
+  {
+    "cycle": 19,
+    "gasUsed": "58807",
+    "timeMs": 7821
+  },
+  {
+    "cycle": 20,
+    "gasUsed": "58738",
+    "timeMs": 2812
+  },
+  {
+    "cycle": 21,
+    "gasUsed": "58817",
+    "timeMs": 2809
+  },
+  {
+    "cycle": 22,
+    "gasUsed": "58817",
+    "timeMs": 2685
+  },
+  {
+    "cycle": 23,
+    "gasUsed": "58808",
+    "timeMs": 2734
+  },
+  {
+    "cycle": 24,
+    "gasUsed": "58817",
+    "timeMs": 2697
+  },
+  {
+    "cycle": 25,
+    "gasUsed": "58817",
+    "timeMs": 2328
+  },
+  {
+    "cycle": 26,
+    "gasUsed": "58813",
+    "timeMs": 2162
+  },
+  {
+    "cycle": 27,
+    "gasUsed": "58801",
+    "timeMs": 3112
+  },
+  {
+    "cycle": 28,
+    "gasUsed": "58813",
+    "timeMs": 2306
+  },
+  {
+    "cycle": 29,
+    "gasUsed": "58808",
+    "timeMs": 2847
+  },
+  {
+    "cycle": 30,
+    "gasUsed": "58813",
+    "timeMs": 2813
+  },
+  {
+    "cycle": 31,
+    "gasUsed": "58792",
+    "timeMs": 2698
+  },
+  {
+    "cycle": 32,
+    "gasUsed": "58817",
+    "timeMs": 2652
+  },
+  {
+    "cycle": 33,
+    "gasUsed": "58813",
+    "timeMs": 3097
+  },
+  {
+    "cycle": 34,
+    "gasUsed": "58817",
+    "timeMs": 2511
+  },
+  {
+    "cycle": 35,
+    "gasUsed": "58811",
+    "timeMs": 2977
+  },
+  {
+    "cycle": 36,
+    "gasUsed": "58817",
+    "timeMs": 2459
+  },
+  {
+    "cycle": 37,
+    "gasUsed": "58817",
+    "timeMs": 3017
+  },
+  {
+    "cycle": 38,
+    "gasUsed": "58813",
+    "timeMs": 2618
+  },
+  {
+    "cycle": 39,
+    "gasUsed": "58817",
+    "timeMs": 2987
+  },
+  {
+    "cycle": 40,
+    "gasUsed": "58817",
+    "timeMs": 2462
+  },
+  {
+    "cycle": 41,
+    "gasUsed": "58817",
+    "timeMs": 2984
+  },
+  {
+    "cycle": 42,
+    "gasUsed": "58814",
+    "timeMs": 2935
+  },
+  {
+    "cycle": 43,
+    "gasUsed": "58728",
+    "timeMs": 2258
+  },
+  {
+    "cycle": 44,
+    "gasUsed": "58807",
+    "timeMs": 2377
+  },
+  {
+    "cycle": 45,
+    "gasUsed": "58798",
+    "timeMs": 2970
+  },
+  {
+    "cycle": 46,
+    "gasUsed": "58817",
+    "timeMs": 2888
+  },
+  {
+    "cycle": 47,
+    "gasUsed": "58803",
+    "timeMs": 2260
+  },
+  {
+    "cycle": 48,
+    "gasUsed": "58807",
+    "timeMs": 2905
+  },
+  {
+    "cycle": 49,
+    "gasUsed": "58802",
+    "timeMs": 2734
+  },
+  {
+    "cycle": 50,
+    "gasUsed": "58816",
+    "timeMs": 2670
+  },
+  {
+    "cycle": 51,
+    "gasUsed": "58813",
+    "timeMs": 2899
+  },
+  {
+    "cycle": 52,
+    "gasUsed": "58795",
+    "timeMs": 2906
+  },
+  {
+    "cycle": 53,
+    "gasUsed": "58811",
+    "timeMs": 2823
+  },
+  {
+    "cycle": 54,
+    "gasUsed": "58805",
+    "timeMs": 2847
+  },
+  {
+    "cycle": 55,
+    "gasUsed": "58817",
+    "timeMs": 2648
+  },
+  {
+    "cycle": 56,
+    "gasUsed": "58804",
+    "timeMs": 2797
+  },
+  {
+    "cycle": 57,
+    "gasUsed": "58800",
+    "timeMs": 2686
+  },
+  {
+    "cycle": 58,
+    "gasUsed": "58817",
+    "timeMs": 2770
+  },
+  {
+    "cycle": 59,
+    "gasUsed": "58796",
+    "timeMs": 2773
+  },
+  {
+    "cycle": 60,
+    "gasUsed": "58670",
+    "timeMs": 2697
+  },
+  {
+    "cycle": 61,
+    "gasUsed": "58805",
+    "timeMs": 2634
+  },
+  {
+    "cycle": 62,
+    "gasUsed": "58817",
+    "timeMs": 2721
+  },
+  {
+    "cycle": 63,
+    "gasUsed": "58537",
+    "timeMs": 2750
+  },
+  {
+    "cycle": 64,
+    "gasUsed": "58814",
+    "timeMs": 7512
+  },
+  {
+    "cycle": 65,
+    "gasUsed": "58813",
+    "timeMs": 3118
+  },
+  {
+    "cycle": 66,
+    "gasUsed": "58816",
+    "timeMs": 2432
+  },
+  {
+    "cycle": 67,
+    "gasUsed": "64088",
+    "timeMs": 3082
+  },
+  {
+    "cycle": 68,
+    "gasUsed": "64106",
+    "timeMs": 3438
+  },
+  {
+    "cycle": 69,
+    "gasUsed": "64097",
+    "timeMs": 2530
+  },
+  {
+    "cycle": 70,
+    "gasUsed": "64090",
+    "timeMs": 3007
+  },
+  {
+    "cycle": 71,
+    "gasUsed": "64074",
+    "timeMs": 2877
+  },
+  {
+    "cycle": 72,
+    "gasUsed": "64057",
+    "timeMs": 2932
+  },
+  {
+    "cycle": 73,
+    "gasUsed": "64092",
+    "timeMs": 2706
+  },
+  {
+    "cycle": 74,
+    "gasUsed": "64092",
+    "timeMs": 2792
+  },
+  {
+    "cycle": 75,
+    "gasUsed": "63884",
+    "timeMs": 2645
+  },
+  {
+    "cycle": 76,
+    "gasUsed": "64097",
+    "timeMs": 2275
+  },
+  {
+    "cycle": 77,
+    "gasUsed": "64106",
+    "timeMs": 2765
+  },
+  {
+    "cycle": 78,
+    "gasUsed": "64106",
+    "timeMs": 2777
+  },
+  {
+    "cycle": 79,
+    "gasUsed": "64102",
+    "timeMs": 2739
+  },
+  {
+    "cycle": 80,
+    "gasUsed": "64106",
+    "timeMs": 7962
+  },
+  {
+    "cycle": 81,
+    "gasUsed": "64097",
+    "timeMs": 2826
+  },
+  {
+    "cycle": 82,
+    "gasUsed": "64094",
+    "timeMs": 2697
+  },
+  {
+    "cycle": 83,
+    "gasUsed": "64104",
+    "timeMs": 2692
+  },
+  {
+    "cycle": 84,
+    "gasUsed": "64106",
+    "timeMs": 2679
+  },
+  {
+    "cycle": 85,
+    "gasUsed": "63837",
+    "timeMs": 2791
+  },
+  {
+    "cycle": 86,
+    "gasUsed": "64094",
+    "timeMs": 7378
+  },
+  {
+    "cycle": 87,
+    "gasUsed": "64104",
+    "timeMs": 2778
+  },
+  {
+    "cycle": 88,
+    "gasUsed": "64106",
+    "timeMs": 2748
+  },
+  {
+    "cycle": 89,
+    "gasUsed": "64095",
+    "timeMs": 2650
+  },
+  {
+    "cycle": 90,
+    "gasUsed": "64097",
+    "timeMs": 2827
+  },
+  {
+    "cycle": 91,
+    "gasUsed": "64102",
+    "timeMs": 2702
+  },
+  {
+    "cycle": 92,
+    "gasUsed": "64106",
+    "timeMs": 2882
+  },
+  {
+    "cycle": 93,
+    "gasUsed": "64093",
+    "timeMs": 7539
+  },
+  {
+    "cycle": 94,
+    "gasUsed": "64097",
+    "timeMs": 2503
+  },
+  {
+    "cycle": 95,
+    "gasUsed": "64100",
+    "timeMs": 3061
+  },
+  {
+    "cycle": 96,
+    "gasUsed": "64106",
+    "timeMs": 2986
+  },
+  {
+    "cycle": 97,
+    "gasUsed": "64100",
+    "timeMs": 2470
+  },
+  {
+    "cycle": 98,
+    "gasUsed": "64102",
+    "timeMs": 3120
+  },
+  {
+    "cycle": 99,
+    "gasUsed": "64097",
+    "timeMs": 2450
+  },
+  {
+    "cycle": 100,
+    "gasUsed": "64092",
+    "timeMs": 2512
+  },
+  {
+    "cycle": 101,
+    "gasUsed": "64097",
+    "timeMs": 3024
+  },
+  {
+    "cycle": 102,
+    "gasUsed": "64091",
+    "timeMs": 2668
+  },
+  {
+    "cycle": 103,
+    "gasUsed": "64106",
+    "timeMs": 2667
+  },
+  {
+    "cycle": 104,
+    "gasUsed": "64106",
+    "timeMs": 2878
+  },
+  {
+    "cycle": 105,
+    "gasUsed": "64106",
+    "timeMs": 2873
+  },
+  {
+    "cycle": 106,
+    "gasUsed": "64074",
+    "timeMs": 2733
+  },
+  {
+    "cycle": 107,
+    "gasUsed": "64106",
+    "timeMs": 2677
+  },
+  {
+    "cycle": 108,
+    "gasUsed": "64100",
+    "timeMs": 2682
+  },
+  {
+    "cycle": 109,
+    "gasUsed": "64084",
+    "timeMs": 2665
+  },
+  {
+    "cycle": 110,
+    "gasUsed": "64088",
+    "timeMs": 2665
+  },
+  {
+    "cycle": 111,
+    "gasUsed": "64106",
+    "timeMs": 2667
+  },
+  {
+    "cycle": 112,
+    "gasUsed": "64106",
+    "timeMs": 2754
+  },
+  {
+    "cycle": 113,
+    "gasUsed": "64104",
+    "timeMs": 7322
+  },
+  {
+    "cycle": 114,
+    "gasUsed": "64049",
+    "timeMs": 2099
+  },
+  {
+    "cycle": 115,
+    "gasUsed": "64106",
+    "timeMs": 2802
+  },
+  {
+    "cycle": 116,
+    "gasUsed": "64094",
+    "timeMs": 2688
+  },
+  {
+    "cycle": 117,
+    "gasUsed": "64106",
+    "timeMs": 2683
+  },
+  {
+    "cycle": 118,
+    "gasUsed": "64095",
+    "timeMs": 2274
+  },
+  {
+    "cycle": 119,
+    "gasUsed": "64097",
+    "timeMs": 2769
+  },
+  {
+    "cycle": 120,
+    "gasUsed": "64081",
+    "timeMs": 2300
+  },
+  {
+    "cycle": 121,
+    "gasUsed": "64009",
+    "timeMs": 2840
+  },
+  {
+    "cycle": 122,
+    "gasUsed": "64091",
+    "timeMs": 2953
+  },
+  {
+    "cycle": 123,
+    "gasUsed": "64097",
+    "timeMs": 2873
+  },
+  {
+    "cycle": 124,
+    "gasUsed": "64102",
+    "timeMs": 3112
+  },
+  {
+    "cycle": 125,
+    "gasUsed": "64102",
+    "timeMs": 2920
+  },
+  {
+    "cycle": 126,
+    "gasUsed": "64072",
+    "timeMs": 2904
+  },
+  {
+    "cycle": 127,
+    "gasUsed": "64097",
+    "timeMs": 2475
+  },
+  {
+    "cycle": 128,
+    "gasUsed": "64094",
+    "timeMs": 2991
+  },
+  {
+    "cycle": 129,
+    "gasUsed": "63906",
+    "timeMs": 7987
+  },
+  {
+    "cycle": 130,
+    "gasUsed": "61529",
+    "timeMs": 2605
+  },
+  {
+    "cycle": 131,
+    "gasUsed": "61510",
+    "timeMs": 2922
+  },
+  {
+    "cycle": 132,
+    "gasUsed": "61530",
+    "timeMs": 2742
+  },
+  {
+    "cycle": 133,
+    "gasUsed": "61355",
+    "timeMs": 7665
+  },
+  {
+    "cycle": 134,
+    "gasUsed": "61521",
+    "timeMs": 2798
+  },
+  {
+    "cycle": 135,
+    "gasUsed": "61510",
+    "timeMs": 2924
+  },
+  {
+    "cycle": 136,
+    "gasUsed": "61529",
+    "timeMs": 2239
+  },
+  {
+    "cycle": 137,
+    "gasUsed": "61518",
+    "timeMs": 3010
+  },
+  {
+    "cycle": 138,
+    "gasUsed": "61509",
+    "timeMs": 2785
+  },
+  {
+    "cycle": 139,
+    "gasUsed": "61522",
+    "timeMs": 2248
+  },
+  {
+    "cycle": 140,
+    "gasUsed": "61530",
+    "timeMs": 2973
+  },
+  {
+    "cycle": 141,
+    "gasUsed": "61529",
+    "timeMs": 2869
+  },
+  {
+    "cycle": 142,
+    "gasUsed": "61530",
+    "timeMs": 2778
+  },
+  {
+    "cycle": 143,
+    "gasUsed": "61522",
+    "timeMs": 2676
+  },
+  {
+    "cycle": 144,
+    "gasUsed": "61527",
+    "timeMs": 2920
+  },
+  {
+    "cycle": 145,
+    "gasUsed": "61494",
+    "timeMs": 2411
+  },
+  {
+    "cycle": 146,
+    "gasUsed": "61500",
+    "timeMs": 2884
+  },
+  {
+    "cycle": 147,
+    "gasUsed": "61530",
+    "timeMs": 2204
+  },
+  {
+    "cycle": 148,
+    "gasUsed": "61426",
+    "timeMs": 3003
+  },
+  {
+    "cycle": 149,
+    "gasUsed": "61526",
+    "timeMs": 2449
+  },
+  {
+    "cycle": 150,
+    "gasUsed": "61506",
+    "timeMs": 2851
+  },
+  {
+    "cycle": 151,
+    "gasUsed": "61518",
+    "timeMs": 2903
+  },
+  {
+    "cycle": 152,
+    "gasUsed": "61530",
+    "timeMs": 2909
+  },
+  {
+    "cycle": 153,
+    "gasUsed": "61445",
+    "timeMs": 2506
+  },
+  {
+    "cycle": 154,
+    "gasUsed": "61529",
+    "timeMs": 3939
+  },
+  {
+    "cycle": 155,
+    "gasUsed": "61510",
+    "timeMs": 3061
+  },
+  {
+    "cycle": 156,
+    "gasUsed": "61524",
+    "timeMs": 2990
+  },
+  {
+    "cycle": 157,
+    "gasUsed": "61477",
+    "timeMs": 2999
+  },
+  {
+    "cycle": 158,
+    "gasUsed": "61515",
+    "timeMs": 3225
+  },
+  {
+    "cycle": 159,
+    "gasUsed": "61507",
+    "timeMs": 3030
+  },
+  {
+    "cycle": 160,
+    "gasUsed": "61529",
+    "timeMs": 3014
+  },
+  {
+    "cycle": 161,
+    "gasUsed": "61529",
+    "timeMs": 2440
+  },
+  {
+    "cycle": 162,
+    "gasUsed": "61521",
+    "timeMs": 3173
+  },
+  {
+    "cycle": 163,
+    "gasUsed": "61521",
+    "timeMs": 3272
+  },
+  {
+    "cycle": 164,
+    "gasUsed": "61518",
+    "timeMs": 4134
+  },
+  {
+    "cycle": 165,
+    "gasUsed": "61530",
+    "timeMs": 2983
+  },
+  {
+    "cycle": 166,
+    "gasUsed": "61513",
+    "timeMs": 2922
+  },
+  {
+    "cycle": 167,
+    "gasUsed": "61518",
+    "timeMs": 8098
+  },
+  {
+    "cycle": 168,
+    "gasUsed": "61509",
+    "timeMs": 3137
+  },
+  {
+    "cycle": 169,
+    "gasUsed": "61504",
+    "timeMs": 2832
+  },
+  {
+    "cycle": 170,
+    "gasUsed": "61448",
+    "timeMs": 3009
+  },
+  {
+    "cycle": 171,
+    "gasUsed": "61518",
+    "timeMs": 2800
+  },
+  {
+    "cycle": 172,
+    "gasUsed": "61421",
+    "timeMs": 3105
+  },
+  {
+    "cycle": 173,
+    "gasUsed": "61518",
+    "timeMs": 2998
+  },
+  {
+    "cycle": 174,
+    "gasUsed": "61526",
+    "timeMs": 2836
+  },
+  {
+    "cycle": 175,
+    "gasUsed": "61529",
+    "timeMs": 2766
+  },
+  {
+    "cycle": 176,
+    "gasUsed": "61530",
+    "timeMs": 2774
+  },
+  {
+    "cycle": 177,
+    "gasUsed": "61492",
+    "timeMs": 2787
+  },
+  {
+    "cycle": 178,
+    "gasUsed": "61517",
+    "timeMs": 2806
+  },
+  {
+    "cycle": 179,
+    "gasUsed": "61498",
+    "timeMs": 2784
+  },
+  {
+    "cycle": 180,
+    "gasUsed": "61530",
+    "timeMs": 2769
+  },
+  {
+    "cycle": 181,
+    "gasUsed": "61527",
+    "timeMs": 2997
+  },
+  {
+    "cycle": 182,
+    "gasUsed": "61529",
+    "timeMs": 2986
+  },
+  {
+    "cycle": 183,
+    "gasUsed": "61521",
+    "timeMs": 2999
+  },
+  {
+    "cycle": 184,
+    "gasUsed": "61530",
+    "timeMs": 3007
+  },
+  {
+    "cycle": 185,
+    "gasUsed": "61530",
+    "timeMs": 2988
+  },
+  {
+    "cycle": 186,
+    "gasUsed": "61518",
+    "timeMs": 2484
+  },
+  {
+    "cycle": 187,
+    "gasUsed": "61530",
+    "timeMs": 3089
+  },
+  {
+    "cycle": 188,
+    "gasUsed": "61530",
+    "timeMs": 3051
+  },
+  {
+    "cycle": 189,
+    "gasUsed": "61530",
+    "timeMs": 2973
+  },
+  {
+    "cycle": 190,
+    "gasUsed": "61530",
+    "timeMs": 3003
+  },
+  {
+    "cycle": 191,
+    "gasUsed": "61529",
+    "timeMs": 2894
+  },
+  {
+    "cycle": 192,
+    "gasUsed": "61522",
+    "timeMs": 2767
+  },
+  {
+    "cycle": 193,
+    "gasUsed": "61530",
+    "timeMs": 2326
+  },
+  {
+    "cycle": 194,
+    "gasUsed": "61530",
+    "timeMs": 2898
+  },
+  {
+    "cycle": 195,
+    "gasUsed": "67434",
+    "timeMs": 2787
+  },
+  {
+    "cycle": 196,
+    "gasUsed": "67673",
+    "timeMs": 3086
+  },
+  {
+    "cycle": 197,
+    "gasUsed": "67431",
+    "timeMs": 2314
+  },
+  {
+    "cycle": 198,
+    "gasUsed": "67685",
+    "timeMs": 2988
+  },
+  {
+    "cycle": 199,
+    "gasUsed": "67651",
+    "timeMs": 2961
+  },
+  {
+    "cycle": 200,
+    "gasUsed": "67671",
+    "timeMs": 2916
+  },
+  {
+    "cycle": 201,
+    "gasUsed": "67685",
+    "timeMs": 2787
+  },
+  {
+    "cycle": 202,
+    "gasUsed": "67439",
+    "timeMs": 3078
+  },
+  {
+    "cycle": 203,
+    "gasUsed": "67535",
+    "timeMs": 2355
+  },
+  {
+    "cycle": 204,
+    "gasUsed": "67685",
+    "timeMs": 2954
+  },
+  {
+    "cycle": 205,
+    "gasUsed": "67685",
+    "timeMs": 2792
+  },
+  {
+    "cycle": 206,
+    "gasUsed": "67681",
+    "timeMs": 2314
+  },
+  {
+    "cycle": 207,
+    "gasUsed": "67685",
+    "timeMs": 2912
+  },
+  {
+    "cycle": 208,
+    "gasUsed": "67685",
+    "timeMs": 2823
+  },
+  {
+    "cycle": 209,
+    "gasUsed": "67679",
+    "timeMs": 7508
+  },
+  {
+    "cycle": 210,
+    "gasUsed": "67652",
+    "timeMs": 3175
+  },
+  {
+    "cycle": 211,
+    "gasUsed": "67685",
+    "timeMs": 3012
+  },
+  {
+    "cycle": 212,
+    "gasUsed": "67685",
+    "timeMs": 3046
+  },
+  {
+    "cycle": 213,
+    "gasUsed": "67673",
+    "timeMs": 3011
+  },
+  {
+    "cycle": 214,
+    "gasUsed": "67685",
+    "timeMs": 3010
+  },
+  {
+    "cycle": 215,
+    "gasUsed": "67532",
+    "timeMs": 3103
+  },
+  {
+    "cycle": 216,
+    "gasUsed": "67667",
+    "timeMs": 3061
+  },
+  {
+    "cycle": 217,
+    "gasUsed": "67685",
+    "timeMs": 7785
+  },
+  {
+    "cycle": 218,
+    "gasUsed": "67673",
+    "timeMs": 3141
+  },
+  {
+    "cycle": 219,
+    "gasUsed": "67685",
+    "timeMs": 2984
+  },
+  {
+    "cycle": 220,
+    "gasUsed": "67685",
+    "timeMs": 7428
+  },
+  {
+    "cycle": 221,
+    "gasUsed": "67679",
+    "timeMs": 2962
+  },
+  {
+    "cycle": 222,
+    "gasUsed": "67663",
+    "timeMs": 2914
+  },
+  {
+    "cycle": 223,
+    "gasUsed": "67664",
+    "timeMs": 2997
+  },
+  {
+    "cycle": 224,
+    "gasUsed": "67685",
+    "timeMs": 2795
+  },
+  {
+    "cycle": 225,
+    "gasUsed": "67683",
+    "timeMs": 2900
+  },
+  {
+    "cycle": 226,
+    "gasUsed": "67673",
+    "timeMs": 2786
+  },
+  {
+    "cycle": 227,
+    "gasUsed": "67685",
+    "timeMs": 2999
+  },
+  {
+    "cycle": 228,
+    "gasUsed": "67683",
+    "timeMs": 2817
+  },
+  {
+    "cycle": 229,
+    "gasUsed": "67673",
+    "timeMs": 3002
+  },
+  {
+    "cycle": 230,
+    "gasUsed": "67586",
+    "timeMs": 2847
+  },
+  {
+    "cycle": 231,
+    "gasUsed": "67679",
+    "timeMs": 2745
+  },
+  {
+    "cycle": 232,
+    "gasUsed": "67681",
+    "timeMs": 2728
+  },
+  {
+    "cycle": 233,
+    "gasUsed": "67685",
+    "timeMs": 2792
+  },
+  {
+    "cycle": 234,
+    "gasUsed": "67681",
+    "timeMs": 2778
+  },
+  {
+    "cycle": 235,
+    "gasUsed": "67671",
+    "timeMs": 2806
+  },
+  {
+    "cycle": 236,
+    "gasUsed": "67683",
+    "timeMs": 7432
+  },
+  {
+    "cycle": 237,
+    "gasUsed": "67685",
+    "timeMs": 2900
+  },
+  {
+    "cycle": 238,
+    "gasUsed": "67685",
+    "timeMs": 2997
+  },
+  {
+    "cycle": 239,
+    "gasUsed": "67671",
+    "timeMs": 3159
+  },
+  {
+    "cycle": 240,
+    "gasUsed": "67685",
+    "timeMs": 2955
+  },
+  {
+    "cycle": 241,
+    "gasUsed": "67661",
+    "timeMs": 2985
+  },
+  {
+    "cycle": 242,
+    "gasUsed": "67685",
+    "timeMs": 3016
+  },
+  {
+    "cycle": 243,
+    "gasUsed": "67679",
+    "timeMs": 7735
+  },
+  {
+    "cycle": 244,
+    "gasUsed": "67673",
+    "timeMs": 3137
+  },
+  {
+    "cycle": 245,
+    "gasUsed": "67673",
+    "timeMs": 2952
+  },
+  {
+    "cycle": 246,
+    "gasUsed": "67685",
+    "timeMs": 2964
+  },
+  {
+    "cycle": 247,
+    "gasUsed": "67668",
+    "timeMs": 3109
+  },
+  {
+    "cycle": 248,
+    "gasUsed": "67685",
+    "timeMs": 2785
+  },
+  {
+    "cycle": 249,
+    "gasUsed": "67681",
+    "timeMs": 2735
+  },
+  {
+    "cycle": 250,
+    "gasUsed": "67685",
+    "timeMs": 2826
+  },
+  {
+    "cycle": 251,
+    "gasUsed": "67671",
+    "timeMs": 7532
+  },
+  {
+    "cycle": 252,
+    "gasUsed": "67685",
+    "timeMs": 2925
+  },
+  {
+    "cycle": 253,
+    "gasUsed": "63711",
+    "timeMs": 2712
+  },
+  {
+    "cycle": 254,
+    "gasUsed": "63706",
+    "timeMs": 2706
+  },
+  {
+    "cycle": 255,
+    "gasUsed": "63711",
+    "timeMs": 2752
+  },
+  {
+    "cycle": 256,
+    "gasUsed": "63710",
+    "timeMs": 2746
+  },
+  {
+    "cycle": 257,
+    "gasUsed": "63613",
+    "timeMs": 2306
+  },
+  {
+    "cycle": 258,
+    "gasUsed": "63612",
+    "timeMs": 3010
+  },
+  {
+    "cycle": 259,
+    "gasUsed": "63710",
+    "timeMs": 2988
+  },
+  {
+    "cycle": 260,
+    "gasUsed": "63711",
+    "timeMs": 2788
+  },
+  {
+    "cycle": 261,
+    "gasUsed": "63706",
+    "timeMs": 2798
+  },
+  {
+    "cycle": 262,
+    "gasUsed": "63699",
+    "timeMs": 2738
+  },
+  {
+    "cycle": 263,
+    "gasUsed": "63708",
+    "timeMs": 7436
+  },
+  {
+    "cycle": 264,
+    "gasUsed": "63711",
+    "timeMs": 2988
+  },
+  {
+    "cycle": 265,
+    "gasUsed": "63486",
+    "timeMs": 2793
+  },
+  {
+    "cycle": 266,
+    "gasUsed": "63506",
+    "timeMs": 2905
+  },
+  {
+    "cycle": 267,
+    "gasUsed": "63711",
+    "timeMs": 7865
+  },
+  {
+    "cycle": 268,
+    "gasUsed": "63706",
+    "timeMs": 3067
+  },
+  {
+    "cycle": 269,
+    "gasUsed": "63698",
+    "timeMs": 2503
+  },
+  {
+    "cycle": 270,
+    "gasUsed": "63706",
+    "timeMs": 3495
+  },
+  {
+    "cycle": 271,
+    "gasUsed": "63689",
+    "timeMs": 3167
+  },
+  {
+    "cycle": 272,
+    "gasUsed": "63711",
+    "timeMs": 3416
+  },
+  {
+    "cycle": 273,
+    "gasUsed": "63699",
+    "timeMs": 2513
+  },
+  {
+    "cycle": 274,
+    "gasUsed": "63711",
+    "timeMs": 3480
+  },
+  {
+    "cycle": 275,
+    "gasUsed": "63699",
+    "timeMs": 2891
+  },
+  {
+    "cycle": 276,
+    "gasUsed": "63699",
+    "timeMs": 14238
+  },
+  {
+    "cycle": 277,
+    "gasUsed": "63711",
+    "timeMs": 4267
+  },
+  {
+    "cycle": 278,
+    "gasUsed": "63605",
+    "timeMs": 3508
+  },
+  {
+    "cycle": 279,
+    "gasUsed": "63711",
+    "timeMs": 3007
+  },
+  {
+    "cycle": 280,
+    "gasUsed": "63711",
+    "timeMs": 2999
+  },
+  {
+    "cycle": 281,
+    "gasUsed": "63694",
+    "timeMs": 3117
+  },
+  {
+    "cycle": 282,
+    "gasUsed": "63711",
+    "timeMs": 2311
+  },
+  {
+    "cycle": 283,
+    "gasUsed": "63703",
+    "timeMs": 2458
+  },
+  {
+    "cycle": 284,
+    "gasUsed": "63682",
+    "timeMs": 2610
+  },
+  {
+    "cycle": 285,
+    "gasUsed": "63699",
+    "timeMs": 2344
+  },
+  {
+    "cycle": 286,
+    "gasUsed": "63706",
+    "timeMs": 2910
+  },
+  {
+    "cycle": 287,
+    "gasUsed": "63689",
+    "timeMs": 2836
+  },
+  {
+    "cycle": 288,
+    "gasUsed": "63699",
+    "timeMs": 2307
+  },
+  {
+    "cycle": 289,
+    "gasUsed": "63711",
+    "timeMs": 2925
+  },
+  {
+    "cycle": 290,
+    "gasUsed": "63711",
+    "timeMs": 2857
+  },
+  {
+    "cycle": 291,
+    "gasUsed": "63706",
+    "timeMs": 2357
+  },
+  {
+    "cycle": 292,
+    "gasUsed": "63710",
+    "timeMs": 2913
+  },
+  {
+    "cycle": 293,
+    "gasUsed": "63596",
+    "timeMs": 2894
+  },
+  {
+    "cycle": 294,
+    "gasUsed": "63699",
+    "timeMs": 2993
+  },
+  {
+    "cycle": 295,
+    "gasUsed": "63711",
+    "timeMs": 2972
+  },
+  {
+    "cycle": 296,
+    "gasUsed": "63711",
+    "timeMs": 2978
+  },
+  {
+    "cycle": 297,
+    "gasUsed": "63489",
+    "timeMs": 3082
+  },
+  {
+    "cycle": 298,
+    "gasUsed": "63710",
+    "timeMs": 2982
+  },
+  {
+    "cycle": 299,
+    "gasUsed": "63701",
+    "timeMs": 3039
+  },
+  {
+    "cycle": 300,
+    "gasUsed": "63711",
+    "timeMs": 2976
+  },
+  {
+    "cycle": 301,
+    "gasUsed": "63711",
+    "timeMs": 3014
+  },
+  {
+    "cycle": 302,
+    "gasUsed": "63586",
+    "timeMs": 2732
+  },
+  {
+    "cycle": 303,
+    "gasUsed": "63711",
+    "timeMs": 2468
+  },
+  {
+    "cycle": 304,
+    "gasUsed": "63692",
+    "timeMs": 2887
+  },
+  {
+    "cycle": 305,
+    "gasUsed": "63698",
+    "timeMs": 2775
+  },
+  {
+    "cycle": 306,
+    "gasUsed": "63711",
+    "timeMs": 2763
+  },
+  {
+    "cycle": 307,
+    "gasUsed": "63710",
+    "timeMs": 2972
+  },
+  {
+    "cycle": 308,
+    "gasUsed": "63589",
+    "timeMs": 2785
+  },
+  {
+    "cycle": 309,
+    "gasUsed": "63711",
+    "timeMs": 2765
+  },
+  {
+    "cycle": 310,
+    "gasUsed": "63710",
+    "timeMs": 2758
+  },
+  {
+    "cycle": 311,
+    "gasUsed": "63699",
+    "timeMs": 2847
+  },
+  {
+    "cycle": 312,
+    "gasUsed": "63701",
+    "timeMs": 2811
+  },
+  {
+    "cycle": 313,
+    "gasUsed": "63711",
+    "timeMs": 2869
+  },
+  {
+    "cycle": 314,
+    "gasUsed": "63711",
+    "timeMs": 7627
+  },
+  {
+    "cycle": 315,
+    "gasUsed": "67528",
+    "timeMs": 2849
+  },
+  {
+    "cycle": 316,
+    "gasUsed": "67516",
+    "timeMs": 2763
+  },
+  {
+    "cycle": 317,
+    "gasUsed": "67514",
+    "timeMs": 2289
+  },
+  {
+    "cycle": 318,
+    "gasUsed": "67516",
+    "timeMs": 2878
+  },
+  {
+    "cycle": 319,
+    "gasUsed": "67528",
+    "timeMs": 2791
+  },
+  {
+    "cycle": 320,
+    "gasUsed": "67518",
+    "timeMs": 2398
+  },
+  {
+    "cycle": 321,
+    "gasUsed": "67513",
+    "timeMs": 2933
+  },
+  {
+    "cycle": 322,
+    "gasUsed": "67516",
+    "timeMs": 2805
+  },
+  {
+    "cycle": 323,
+    "gasUsed": "67482",
+    "timeMs": 7506
+  },
+  {
+    "cycle": 324,
+    "gasUsed": "67526",
+    "timeMs": 3221
+  },
+  {
+    "cycle": 325,
+    "gasUsed": "67526",
+    "timeMs": 2950
+  },
+  {
+    "cycle": 326,
+    "gasUsed": "67528",
+    "timeMs": 3003
+  },
+  {
+    "cycle": 327,
+    "gasUsed": "67526",
+    "timeMs": 3042
+  },
+  {
+    "cycle": 328,
+    "gasUsed": "67518",
+    "timeMs": 3105
+  },
+  {
+    "cycle": 329,
+    "gasUsed": "67040",
+    "timeMs": 2986
+  },
+  {
+    "cycle": 330,
+    "gasUsed": "67528",
+    "timeMs": 2994
+  },
+  {
+    "cycle": 331,
+    "gasUsed": "67516",
+    "timeMs": 2992
+  },
+  {
+    "cycle": 332,
+    "gasUsed": "67526",
+    "timeMs": 3010
+  },
+  {
+    "cycle": 333,
+    "gasUsed": "67528",
+    "timeMs": 7545
+  },
+  {
+    "cycle": 334,
+    "gasUsed": "67524",
+    "timeMs": 3020
+  },
+  {
+    "cycle": 335,
+    "gasUsed": "67511",
+    "timeMs": 2818
+  },
+  {
+    "cycle": 336,
+    "gasUsed": "67444",
+    "timeMs": 2774
+  },
+  {
+    "cycle": 337,
+    "gasUsed": "67511",
+    "timeMs": 2398
+  },
+  {
+    "cycle": 338,
+    "gasUsed": "67382",
+    "timeMs": 2892
+  },
+  {
+    "cycle": 339,
+    "gasUsed": "67516",
+    "timeMs": 2949
+  },
+  {
+    "cycle": 340,
+    "gasUsed": "67506",
+    "timeMs": 2978
+  },
+  {
+    "cycle": 341,
+    "gasUsed": "67528",
+    "timeMs": 2799
+  },
+  {
+    "cycle": 342,
+    "gasUsed": "67524",
+    "timeMs": 2767
+  },
+  {
+    "cycle": 343,
+    "gasUsed": "67516",
+    "timeMs": 2779
+  },
+  {
+    "cycle": 344,
+    "gasUsed": "67524",
+    "timeMs": 2879
+  },
+  {
+    "cycle": 345,
+    "gasUsed": "67528",
+    "timeMs": 3055
+  },
+  {
+    "cycle": 346,
+    "gasUsed": "67507",
+    "timeMs": 2177
+  },
+  {
+    "cycle": 347,
+    "gasUsed": "67528",
+    "timeMs": 2886
+  },
+  {
+    "cycle": 348,
+    "gasUsed": "67469",
+    "timeMs": 2616
+  },
+  {
+    "cycle": 349,
+    "gasUsed": "67528",
+    "timeMs": 2190
+  },
+  {
+    "cycle": 350,
+    "gasUsed": "67522",
+    "timeMs": 3143
+  },
+  {
+    "cycle": 351,
+    "gasUsed": "67528",
+    "timeMs": 2404
+  },
+  {
+    "cycle": 352,
+    "gasUsed": "67528",
+    "timeMs": 2861
+  },
+  {
+    "cycle": 353,
+    "gasUsed": "67524",
+    "timeMs": 2502
+  },
+  {
+    "cycle": 354,
+    "gasUsed": "67528",
+    "timeMs": 3103
+  },
+  {
+    "cycle": 355,
+    "gasUsed": "67516",
+    "timeMs": 2548
+  },
+  {
+    "cycle": 356,
+    "gasUsed": "67499",
+    "timeMs": 2641
+  },
+  {
+    "cycle": 357,
+    "gasUsed": "67528",
+    "timeMs": 3086
+  },
+  {
+    "cycle": 358,
+    "gasUsed": "67504",
+    "timeMs": 2985
+  },
+  {
+    "cycle": 359,
+    "gasUsed": "67528",
+    "timeMs": 2467
+  },
+  {
+    "cycle": 360,
+    "gasUsed": "67528",
+    "timeMs": 2448
+  },
+  {
+    "cycle": 361,
+    "gasUsed": "67522",
+    "timeMs": 3090
+  },
+  {
+    "cycle": 362,
+    "gasUsed": "67511",
+    "timeMs": 3100
+  },
+  {
+    "cycle": 363,
+    "gasUsed": "67518",
+    "timeMs": 2991
+  },
+  {
+    "cycle": 364,
+    "gasUsed": "67514",
+    "timeMs": 2355
+  },
+  {
+    "cycle": 365,
+    "gasUsed": "67491",
+    "timeMs": 2410
+  },
+  {
+    "cycle": 366,
+    "gasUsed": "67378",
+    "timeMs": 2869
+  },
+  {
+    "cycle": 367,
+    "gasUsed": "67528",
+    "timeMs": 2299
+  },
+  {
+    "cycle": 368,
+    "gasUsed": "67528",
+    "timeMs": 2889
+  },
+  {
+    "cycle": 369,
+    "gasUsed": "67510",
+    "timeMs": 2466
+  },
+  {
+    "cycle": 370,
+    "gasUsed": "67495",
+    "timeMs": 3115
+  },
+  {
+    "cycle": 371,
+    "gasUsed": "67516",
+    "timeMs": 2521
+  },
+  {
+    "cycle": 372,
+    "gasUsed": "67522",
+    "timeMs": 3049
+  },
+  {
+    "cycle": 373,
+    "gasUsed": "67514",
+    "timeMs": 2786
+  },
+  {
+    "cycle": 374,
+    "gasUsed": "67504",
+    "timeMs": 2789
+  },
+  {
+    "cycle": 375,
+    "gasUsed": "67501",
+    "timeMs": 2769
+  },
+  {
+    "cycle": 376,
+    "gasUsed": "67516",
+    "timeMs": 2809
+  },
+  {
+    "cycle": 377,
+    "gasUsed": "67499",
+    "timeMs": 3006
+  },
+  {
+    "cycle": 378,
+    "gasUsed": "59240",
+    "timeMs": 2786
+  },
+  {
+    "cycle": 379,
+    "gasUsed": "59220",
+    "timeMs": 2987
+  },
+  {
+    "cycle": 380,
+    "gasUsed": "59221",
+    "timeMs": 2990
+  },
+  {
+    "cycle": 381,
+    "gasUsed": "59167",
+    "timeMs": 2972
+  },
+  {
+    "cycle": 382,
+    "gasUsed": "59235",
+    "timeMs": 2826
+  },
+  {
+    "cycle": 383,
+    "gasUsed": "59228",
+    "timeMs": 2528
+  },
+  {
+    "cycle": 384,
+    "gasUsed": "59013",
+    "timeMs": 3213
+  },
+  {
+    "cycle": 385,
+    "gasUsed": "59247",
+    "timeMs": 2902
+  },
+  {
+    "cycle": 386,
+    "gasUsed": "59247",
+    "timeMs": 3362
+  },
+  {
+    "cycle": 387,
+    "gasUsed": "59233",
+    "timeMs": 2907
+  },
+  {
+    "cycle": 388,
+    "gasUsed": "59232",
+    "timeMs": 3033
+  },
+  {
+    "cycle": 389,
+    "gasUsed": "59247",
+    "timeMs": 2954
+  },
+  {
+    "cycle": 390,
+    "gasUsed": "58953",
+    "timeMs": 3119
+  },
+  {
+    "cycle": 391,
+    "gasUsed": "59100",
+    "timeMs": 2742
+  },
+  {
+    "cycle": 392,
+    "gasUsed": "59207",
+    "timeMs": 3160
+  },
+  {
+    "cycle": 393,
+    "gasUsed": "59228",
+    "timeMs": 3000
+  },
+  {
+    "cycle": 394,
+    "gasUsed": "59196",
+    "timeMs": 3012
+  },
+  {
+    "cycle": 395,
+    "gasUsed": "59247",
+    "timeMs": 2739
+  },
+  {
+    "cycle": 396,
+    "gasUsed": "59233",
+    "timeMs": 3112
+  },
+  {
+    "cycle": 397,
+    "gasUsed": "59246",
+    "timeMs": 2855
+  },
+  {
+    "cycle": 398,
+    "gasUsed": "59247",
+    "timeMs": 2298
+  },
+  {
+    "cycle": 399,
+    "gasUsed": "59247",
+    "timeMs": 2871
+  },
+  {
+    "cycle": 400,
+    "gasUsed": "59247",
+    "timeMs": 2789
+  },
+  {
+    "cycle": 401,
+    "gasUsed": "59247",
+    "timeMs": 2771
+  },
+  {
+    "cycle": 402,
+    "gasUsed": "59247",
+    "timeMs": 2827
+  },
+  {
+    "cycle": 403,
+    "gasUsed": "59084",
+    "timeMs": 2320
+  },
+  {
+    "cycle": 404,
+    "gasUsed": "59246",
+    "timeMs": 2882
+  },
+  {
+    "cycle": 405,
+    "gasUsed": "59247",
+    "timeMs": 2813
+  },
+  {
+    "cycle": 406,
+    "gasUsed": "59247",
+    "timeMs": 2770
+  },
+  {
+    "cycle": 407,
+    "gasUsed": "59246",
+    "timeMs": 2726
+  },
+  {
+    "cycle": 408,
+    "gasUsed": "59235",
+    "timeMs": 2784
+  },
+  {
+    "cycle": 409,
+    "gasUsed": "59246",
+    "timeMs": 2783
+  },
+  {
+    "cycle": 410,
+    "gasUsed": "59247",
+    "timeMs": 2729
+  },
+  {
+    "cycle": 411,
+    "gasUsed": "59245",
+    "timeMs": 2740
+  },
+  {
+    "cycle": 412,
+    "gasUsed": "59247",
+    "timeMs": 2802
+  },
+  {
+    "cycle": 413,
+    "gasUsed": "59246",
+    "timeMs": 2986
+  },
+  {
+    "cycle": 414,
+    "gasUsed": "59247",
+    "timeMs": 2784
+  },
+  {
+    "cycle": 415,
+    "gasUsed": "59247",
+    "timeMs": 3059
+  },
+  {
+    "cycle": 416,
+    "gasUsed": "59241",
+    "timeMs": 2951
+  },
+  {
+    "cycle": 417,
+    "gasUsed": "59177",
+    "timeMs": 3116
+  },
+  {
+    "cycle": 418,
+    "gasUsed": "59232",
+    "timeMs": 2958
+  },
+  {
+    "cycle": 419,
+    "gasUsed": "59240",
+    "timeMs": 3013
+  },
+  {
+    "cycle": 420,
+    "gasUsed": "59233",
+    "timeMs": 2966
+  },
+  {
+    "cycle": 421,
+    "gasUsed": "59240",
+    "timeMs": 3146
+  },
+  {
+    "cycle": 422,
+    "gasUsed": "59247",
+    "timeMs": 2944
+  },
+  {
+    "cycle": 423,
+    "gasUsed": "59247",
+    "timeMs": 2948
+  },
+  {
+    "cycle": 424,
+    "gasUsed": "59172",
+    "timeMs": 2491
+  },
+  {
+    "cycle": 425,
+    "gasUsed": "59244",
+    "timeMs": 2940
+  },
+  {
+    "cycle": 426,
+    "gasUsed": "59235",
+    "timeMs": 2803
+  },
+  {
+    "cycle": 427,
+    "gasUsed": "59244",
+    "timeMs": 2781
+  },
+  {
+    "cycle": 428,
+    "gasUsed": "59247",
+    "timeMs": 2834
+  },
+  {
+    "cycle": 429,
+    "gasUsed": "59247",
+    "timeMs": 2760
+  },
+  {
+    "cycle": 430,
+    "gasUsed": "59247",
+    "timeMs": 2767
+  },
+  {
+    "cycle": 431,
+    "gasUsed": "59232",
+    "timeMs": 2882
+  },
+  {
+    "cycle": 432,
+    "gasUsed": "59247",
+    "timeMs": 7566
+  },
+  {
+    "cycle": 433,
+    "gasUsed": "59246",
+    "timeMs": 2957
+  },
+  {
+    "cycle": 434,
+    "gasUsed": "59235",
+    "timeMs": 2979
+  },
+  {
+    "cycle": 435,
+    "gasUsed": "59247",
+    "timeMs": 7510
+  },
+  {
+    "cycle": 436,
+    "gasUsed": "59247",
+    "timeMs": 2956
+  },
+  {
+    "cycle": 437,
+    "gasUsed": "59245",
+    "timeMs": 2837
+  },
+  {
+    "cycle": 438,
+    "gasUsed": "59247",
+    "timeMs": 2795
+  },
+  {
+    "cycle": 439,
+    "gasUsed": "59235",
+    "timeMs": 2767
+  },
+  {
+    "cycle": 440,
+    "gasUsed": "59246",
+    "timeMs": 2752
+  },
+  {
+    "cycle": 441,
+    "gasUsed": "59246",
+    "timeMs": 2838
+  },
+  {
+    "cycle": 442,
+    "gasUsed": "59241",
+    "timeMs": 2953
+  },
+  {
+    "cycle": 443,
+    "gasUsed": "67904",
+    "timeMs": 2823
+  },
+  {
+    "cycle": 444,
+    "gasUsed": "67775",
+    "timeMs": 3166
+  },
+  {
+    "cycle": 445,
+    "gasUsed": "67897",
+    "timeMs": 2956
+  },
+  {
+    "cycle": 446,
+    "gasUsed": "67827",
+    "timeMs": 2998
+  },
+  {
+    "cycle": 447,
+    "gasUsed": "67893",
+    "timeMs": 3149
+  },
+  {
+    "cycle": 448,
+    "gasUsed": "67904",
+    "timeMs": 3265
+  },
+  {
+    "cycle": 449,
+    "gasUsed": "67904",
+    "timeMs": 7631
+  },
+  {
+    "cycle": 450,
+    "gasUsed": "67901",
+    "timeMs": 3082
+  },
+  {
+    "cycle": 451,
+    "gasUsed": "67865",
+    "timeMs": 3386
+  },
+  {
+    "cycle": 452,
+    "gasUsed": "67904",
+    "timeMs": 7677
+  },
+  {
+    "cycle": 453,
+    "gasUsed": "67864",
+    "timeMs": 3102
+  },
+  {
+    "cycle": 454,
+    "gasUsed": "67889",
+    "timeMs": 2901
+  },
+  {
+    "cycle": 455,
+    "gasUsed": "67891",
+    "timeMs": 7741
+  },
+  {
+    "cycle": 456,
+    "gasUsed": "67899",
+    "timeMs": 3176
+  },
+  {
+    "cycle": 457,
+    "gasUsed": "67877",
+    "timeMs": 3018
+  },
+  {
+    "cycle": 458,
+    "gasUsed": "67893",
+    "timeMs": 2794
+  },
+  {
+    "cycle": 459,
+    "gasUsed": "67886",
+    "timeMs": 7612
+  },
+  {
+    "cycle": 460,
+    "gasUsed": "67869",
+    "timeMs": 2936
+  },
+  {
+    "cycle": 461,
+    "gasUsed": "67880",
+    "timeMs": 3044
+  },
+  {
+    "cycle": 462,
+    "gasUsed": "67904",
+    "timeMs": 7594
+  },
+  {
+    "cycle": 463,
+    "gasUsed": "67418",
+    "timeMs": 3012
+  },
+  {
+    "cycle": 464,
+    "gasUsed": "67653",
+    "timeMs": 2799
+  },
+  {
+    "cycle": 465,
+    "gasUsed": "67661",
+    "timeMs": 3292
+  },
+  {
+    "cycle": 466,
+    "gasUsed": "67901",
+    "timeMs": 7398
+  },
+  {
+    "cycle": 467,
+    "gasUsed": "67892",
+    "timeMs": 2919
+  },
+  {
+    "cycle": 468,
+    "gasUsed": "67887",
+    "timeMs": 2876
+  },
+  {
+    "cycle": 469,
+    "gasUsed": "67885",
+    "timeMs": 2956
+  },
+  {
+    "cycle": 470,
+    "gasUsed": "67889",
+    "timeMs": 3106
+  },
+  {
+    "cycle": 471,
+    "gasUsed": "67899",
+    "timeMs": 7760
+  },
+  {
+    "cycle": 472,
+    "gasUsed": "67889",
+    "timeMs": 3099
+  },
+  {
+    "cycle": 473,
+    "gasUsed": "67904",
+    "timeMs": 3004
+  },
+  {
+    "cycle": 474,
+    "gasUsed": "67869",
+    "timeMs": 3010
+  },
+  {
+    "cycle": 475,
+    "gasUsed": "67904",
+    "timeMs": 2995
+  },
+  {
+    "cycle": 476,
+    "gasUsed": "67892",
+    "timeMs": 3002
+  },
+  {
+    "cycle": 477,
+    "gasUsed": "67904",
+    "timeMs": 3024
+  },
+  {
+    "cycle": 478,
+    "gasUsed": "67889",
+    "timeMs": 7468
+  },
+  {
+    "cycle": 479,
+    "gasUsed": "67893",
+    "timeMs": 3041
+  },
+  {
+    "cycle": 480,
+    "gasUsed": "67848",
+    "timeMs": 2803
+  },
+  {
+    "cycle": 481,
+    "gasUsed": "67901",
+    "timeMs": 2758
+  },
+  {
+    "cycle": 482,
+    "gasUsed": "67897",
+    "timeMs": 2757
+  },
+  {
+    "cycle": 483,
+    "gasUsed": "67889",
+    "timeMs": 2908
+  },
+  {
+    "cycle": 484,
+    "gasUsed": "67891",
+    "timeMs": 2836
+  },
+  {
+    "cycle": 485,
+    "gasUsed": "67887",
+    "timeMs": 7467
+  },
+  {
+    "cycle": 486,
+    "gasUsed": "67846",
+    "timeMs": 2953
+  },
+  {
+    "cycle": 487,
+    "gasUsed": "67901",
+    "timeMs": 2799
+  },
+  {
+    "cycle": 488,
+    "gasUsed": "67904",
+    "timeMs": 2794
+  },
+  {
+    "cycle": 489,
+    "gasUsed": "67899",
+    "timeMs": 2803
+  },
+  {
+    "cycle": 490,
+    "gasUsed": "67904",
+    "timeMs": 2779
+  },
+  {
+    "cycle": 491,
+    "gasUsed": "67737",
+    "timeMs": 3011
+  },
+  {
+    "cycle": 492,
+    "gasUsed": "67891",
+    "timeMs": 2821
+  },
+  {
+    "cycle": 493,
+    "gasUsed": "67901",
+    "timeMs": 2957
+  },
+  {
+    "cycle": 494,
+    "gasUsed": "67893",
+    "timeMs": 2901
+  },
+  {
+    "cycle": 495,
+    "gasUsed": "67891",
+    "timeMs": 2787
+  },
+  {
+    "cycle": 496,
+    "gasUsed": "67886",
+    "timeMs": 2795
+  },
+  {
+    "cycle": 497,
+    "gasUsed": "67904",
+    "timeMs": 3026
+  },
+  {
+    "cycle": 498,
+    "gasUsed": "67904",
+    "timeMs": 3257
+  },
+  {
+    "cycle": 499,
+    "gasUsed": "62355",
+    "timeMs": 2992
+  },
+  {
+    "cycle": 500,
+    "gasUsed": "62354",
+    "timeMs": 3101
+  }
+]

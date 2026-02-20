@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment files (contains private keys)
+.env
+
+# Build artifacts
+artifacts/
+cache/
+typechain-types/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test outputs
+coverage/
+coverage.json

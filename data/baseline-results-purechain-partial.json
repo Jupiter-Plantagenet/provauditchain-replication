@@ -1,0 +1,2002 @@
+[
+  {
+    "cycle": 1,
+    "gasUsed": "44292",
+    "timeMs": 4202
+  },
+  {
+    "cycle": 2,
+    "gasUsed": "44316",
+    "timeMs": 4195
+  },
+  {
+    "cycle": 3,
+    "gasUsed": "44316",
+    "timeMs": 4397
+  },
+  {
+    "cycle": 4,
+    "gasUsed": "44304",
+    "timeMs": 4941
+  },
+  {
+    "cycle": 5,
+    "gasUsed": "44316",
+    "timeMs": 4196
+  },
+  {
+    "cycle": 6,
+    "gasUsed": "44316",
+    "timeMs": 4201
+  },
+  {
+    "cycle": 7,
+    "gasUsed": "44316",
+    "timeMs": 4184
+  },
+  {
+    "cycle": 8,
+    "gasUsed": "44316",
+    "timeMs": 4188
+  },
+  {
+    "cycle": 9,
+    "gasUsed": "44316",
+    "timeMs": 4191
+  },
+  {
+    "cycle": 10,
+    "gasUsed": "44316",
+    "timeMs": 4161
+  },
+  {
+    "cycle": 11,
+    "gasUsed": "44316",
+    "timeMs": 4200
+  },
+  {
+    "cycle": 12,
+    "gasUsed": "44316",
+    "timeMs": 4162
+  },
+  {
+    "cycle": 13,
+    "gasUsed": "44316",
+    "timeMs": 4223
+  },
+  {
+    "cycle": 14,
+    "gasUsed": "44316",
+    "timeMs": 4185
+  },
+  {
+    "cycle": 15,
+    "gasUsed": "44316",
+    "timeMs": 4195
+  },
+  {
+    "cycle": 16,
+    "gasUsed": "44304",
+    "timeMs": 4168
+  },
+  {
+    "cycle": 17,
+    "gasUsed": "44316",
+    "timeMs": 4157
+  },
+  {
+    "cycle": 18,
+    "gasUsed": "44316",
+    "timeMs": 4201
+  },
+  {
+    "cycle": 19,
+    "gasUsed": "44316",
+    "timeMs": 4181
+  },
+  {
+    "cycle": 20,
+    "gasUsed": "44316",
+    "timeMs": 4158
+  },
+  {
+    "cycle": 21,
+    "gasUsed": "44316",
+    "timeMs": 4207
+  },
+  {
+    "cycle": 22,
+    "gasUsed": "44316",
+    "timeMs": 4176
+  },
+  {
+    "cycle": 23,
+    "gasUsed": "44316",
+    "timeMs": 4177
+  },
+  {
+    "cycle": 24,
+    "gasUsed": "44316",
+    "timeMs": 4282
+  },
+  {
+    "cycle": 25,
+    "gasUsed": "44316",
+    "timeMs": 4205
+  },
+  {
+    "cycle": 26,
+    "gasUsed": "44316",
+    "timeMs": 4181
+  },
+  {
+    "cycle": 27,
+    "gasUsed": "44316",
+    "timeMs": 4191
+  },
+  {
+    "cycle": 28,
+    "gasUsed": "44316",
+    "timeMs": 4198
+  },
+  {
+    "cycle": 29,
+    "gasUsed": "44316",
+    "timeMs": 4205
+  },
+  {
+    "cycle": 30,
+    "gasUsed": "44316",
+    "timeMs": 4212
+  },
+  {
+    "cycle": 31,
+    "gasUsed": "44292",
+    "timeMs": 4184
+  },
+  {
+    "cycle": 32,
+    "gasUsed": "44316",
+    "timeMs": 4155
+  },
+  {
+    "cycle": 33,
+    "gasUsed": "44316",
+    "timeMs": 4178
+  },
+  {
+    "cycle": 34,
+    "gasUsed": "44316",
+    "timeMs": 4174
+  },
+  {
+    "cycle": 35,
+    "gasUsed": "44316",
+    "timeMs": 4206
+  },
+  {
+    "cycle": 36,
+    "gasUsed": "44316",
+    "timeMs": 4205
+  },
+  {
+    "cycle": 37,
+    "gasUsed": "44316",
+    "timeMs": 4171
+  },
+  {
+    "cycle": 38,
+    "gasUsed": "44316",
+    "timeMs": 4188
+  },
+  {
+    "cycle": 39,
+    "gasUsed": "44316",
+    "timeMs": 4188
+  },
+  {
+    "cycle": 40,
+    "gasUsed": "44316",
+    "timeMs": 4188
+  },
+  {
+    "cycle": 41,
+    "gasUsed": "44316",
+    "timeMs": 4205
+  },
+  {
+    "cycle": 42,
+    "gasUsed": "44316",
+    "timeMs": 4248
+  },
+  {
+    "cycle": 43,
+    "gasUsed": "44316",
+    "timeMs": 4206
+  },
+  {
+    "cycle": 44,
+    "gasUsed": "44316",
+    "timeMs": 4376
+  },
+  {
+    "cycle": 45,
+    "gasUsed": "44316",
+    "timeMs": 4194
+  },
+  {
+    "cycle": 46,
+    "gasUsed": "44316",
+    "timeMs": 4192
+  },
+  {
+    "cycle": 47,
+    "gasUsed": "44316",
+    "timeMs": 4189
+  },
+  {
+    "cycle": 48,
+    "gasUsed": "44316",
+    "timeMs": 4185
+  },
+  {
+    "cycle": 49,
+    "gasUsed": "44304",
+    "timeMs": 4174
+  },
+  {
+    "cycle": 50,
+    "gasUsed": "44316",
+    "timeMs": 4193
+  },
+  {
+    "cycle": 51,
+    "gasUsed": "44316",
+    "timeMs": 4159
+  },
+  {
+    "cycle": 52,
+    "gasUsed": "44304",
+    "timeMs": 4206
+  },
+  {
+    "cycle": 53,
+    "gasUsed": "44316",
+    "timeMs": 4178
+  },
+  {
+    "cycle": 54,
+    "gasUsed": "44304",
+    "timeMs": 4201
+  },
+  {
+    "cycle": 55,
+    "gasUsed": "44316",
+    "timeMs": 4179
+  },
+  {
+    "cycle": 56,
+    "gasUsed": "44304",
+    "timeMs": 4169
+  },
+  {
+    "cycle": 57,
+    "gasUsed": "44316",
+    "timeMs": 4199
+  },
+  {
+    "cycle": 58,
+    "gasUsed": "44316",
+    "timeMs": 4203
+  },
+  {
+    "cycle": 59,
+    "gasUsed": "44304",
+    "timeMs": 4198
+  },
+  {
+    "cycle": 60,
+    "gasUsed": "44316",
+    "timeMs": 4176
+  },
+  {
+    "cycle": 61,
+    "gasUsed": "44304",
+    "timeMs": 4238
+  },
+  {
+    "cycle": 62,
+    "gasUsed": "44316",
+    "timeMs": 4189
+  },
+  {
+    "cycle": 63,
+    "gasUsed": "44316",
+    "timeMs": 4187
+  },
+  {
+    "cycle": 64,
+    "gasUsed": "44316",
+    "timeMs": 4166
+  },
+  {
+    "cycle": 65,
+    "gasUsed": "44316",
+    "timeMs": 4178
+  },
+  {
+    "cycle": 66,
+    "gasUsed": "44316",
+    "timeMs": 4212
+  },
+  {
+    "cycle": 67,
+    "gasUsed": "44304",
+    "timeMs": 4199
+  },
+  {
+    "cycle": 68,
+    "gasUsed": "44316",
+    "timeMs": 4181
+  },
+  {
+    "cycle": 69,
+    "gasUsed": "44316",
+    "timeMs": 4203
+  },
+  {
+    "cycle": 70,
+    "gasUsed": "44304",
+    "timeMs": 4222
+  },
+  {
+    "cycle": 71,
+    "gasUsed": "44304",
+    "timeMs": 4198
+  },
+  {
+    "cycle": 72,
+    "gasUsed": "44280",
+    "timeMs": 4208
+  },
+  {
+    "cycle": 73,
+    "gasUsed": "44304",
+    "timeMs": 4198
+  },
+  {
+    "cycle": 74,
+    "gasUsed": "44304",
+    "timeMs": 4176
+  },
+  {
+    "cycle": 75,
+    "gasUsed": "44316",
+    "timeMs": 4192
+  },
+  {
+    "cycle": 76,
+    "gasUsed": "44316",
+    "timeMs": 4172
+  },
+  {
+    "cycle": 77,
+    "gasUsed": "44316",
+    "timeMs": 4190
+  },
+  {
+    "cycle": 78,
+    "gasUsed": "44316",
+    "timeMs": 4193
+  },
+  {
+    "cycle": 79,
+    "gasUsed": "44316",
+    "timeMs": 4195
+  },
+  {
+    "cycle": 80,
+    "gasUsed": "44316",
+    "timeMs": 4168
+  },
+  {
+    "cycle": 81,
+    "gasUsed": "44316",
+    "timeMs": 4184
+  },
+  {
+    "cycle": 82,
+    "gasUsed": "44304",
+    "timeMs": 4183
+  },
+  {
+    "cycle": 83,
+    "gasUsed": "44316",
+    "timeMs": 4200
+  },
+  {
+    "cycle": 84,
+    "gasUsed": "44316",
+    "timeMs": 4211
+  },
+  {
+    "cycle": 85,
+    "gasUsed": "44304",
+    "timeMs": 4164
+  },
+  {
+    "cycle": 86,
+    "gasUsed": "44304",
+    "timeMs": 4172
+  },
+  {
+    "cycle": 87,
+    "gasUsed": "44316",
+    "timeMs": 4232
+  },
+  {
+    "cycle": 88,
+    "gasUsed": "44316",
+    "timeMs": 4167
+  },
+  {
+    "cycle": 89,
+    "gasUsed": "44316",
+    "timeMs": 4203
+  },
+  {
+    "cycle": 90,
+    "gasUsed": "44316",
+    "timeMs": 4193
+  },
+  {
+    "cycle": 91,
+    "gasUsed": "44316",
+    "timeMs": 4166
+  },
+  {
+    "cycle": 92,
+    "gasUsed": "44316",
+    "timeMs": 4187
+  },
+  {
+    "cycle": 93,
+    "gasUsed": "44316",
+    "timeMs": 4177
+  },
+  {
+    "cycle": 94,
+    "gasUsed": "44316",
+    "timeMs": 4175
+  },
+  {
+    "cycle": 95,
+    "gasUsed": "44316",
+    "timeMs": 4169
+  },
+  {
+    "cycle": 96,
+    "gasUsed": "44316",
+    "timeMs": 4145
+  },
+  {
+    "cycle": 97,
+    "gasUsed": "44316",
+    "timeMs": 4172
+  },
+  {
+    "cycle": 98,
+    "gasUsed": "44316",
+    "timeMs": 4183
+  },
+  {
+    "cycle": 99,
+    "gasUsed": "44316",
+    "timeMs": 4176
+  },
+  {
+    "cycle": 100,
+    "gasUsed": "44304",
+    "timeMs": 4170
+  },
+  {
+    "cycle": 101,
+    "gasUsed": "44316",
+    "timeMs": 4193
+  },
+  {
+    "cycle": 102,
+    "gasUsed": "44316",
+    "timeMs": 4202
+  },
+  {
+    "cycle": 103,
+    "gasUsed": "44316",
+    "timeMs": 4175
+  },
+  {
+    "cycle": 104,
+    "gasUsed": "44316",
+    "timeMs": 4187
+  },
+  {
+    "cycle": 105,
+    "gasUsed": "44316",
+    "timeMs": 4396
+  },
+  {
+    "cycle": 106,
+    "gasUsed": "44316",
+    "timeMs": 4172
+  },
+  {
+    "cycle": 107,
+    "gasUsed": "44316",
+    "timeMs": 4176
+  },
+  {
+    "cycle": 108,
+    "gasUsed": "44316",
+    "timeMs": 4212
+  },
+  {
+    "cycle": 109,
+    "gasUsed": "44316",
+    "timeMs": 4158
+  },
+  {
+    "cycle": 110,
+    "gasUsed": "44304",
+    "timeMs": 4221
+  },
+  {
+    "cycle": 111,
+    "gasUsed": "44316",
+    "timeMs": 4165
+  },
+  {
+    "cycle": 112,
+    "gasUsed": "44316",
+    "timeMs": 4174
+  },
+  {
+    "cycle": 113,
+    "gasUsed": "44316",
+    "timeMs": 4187
+  },
+  {
+    "cycle": 114,
+    "gasUsed": "44316",
+    "timeMs": 4164
+  },
+  {
+    "cycle": 115,
+    "gasUsed": "44316",
+    "timeMs": 4199
+  },
+  {
+    "cycle": 116,
+    "gasUsed": "44304",
+    "timeMs": 4166
+  },
+  {
+    "cycle": 117,
+    "gasUsed": "44316",
+    "timeMs": 4201
+  },
+  {
+    "cycle": 118,
+    "gasUsed": "44316",
+    "timeMs": 4210
+  },
+  {
+    "cycle": 119,
+    "gasUsed": "44316",
+    "timeMs": 4208
+  },
+  {
+    "cycle": 120,
+    "gasUsed": "44304",
+    "timeMs": 4199
+  },
+  {
+    "cycle": 121,
+    "gasUsed": "44316",
+    "timeMs": 4173
+  },
+  {
+    "cycle": 122,
+    "gasUsed": "44316",
+    "timeMs": 4192
+  },
+  {
+    "cycle": 123,
+    "gasUsed": "44316",
+    "timeMs": 4179
+  },
+  {
+    "cycle": 124,
+    "gasUsed": "44316",
+    "timeMs": 4177
+  },
+  {
+    "cycle": 125,
+    "gasUsed": "44316",
+    "timeMs": 4187
+  },
+  {
+    "cycle": 126,
+    "gasUsed": "44316",
+    "timeMs": 4239
+  },
+  {
+    "cycle": 127,
+    "gasUsed": "44316",
+    "timeMs": 4217
+  },
+  {
+    "cycle": 128,
+    "gasUsed": "44304",
+    "timeMs": 4185
+  },
+  {
+    "cycle": 129,
+    "gasUsed": "44316",
+    "timeMs": 4178
+  },
+  {
+    "cycle": 130,
+    "gasUsed": "44316",
+    "timeMs": 4172
+  },
+  {
+    "cycle": 131,
+    "gasUsed": "44316",
+    "timeMs": 4189
+  },
+  {
+    "cycle": 132,
+    "gasUsed": "44316",
+    "timeMs": 4184
+  },
+  {
+    "cycle": 133,
+    "gasUsed": "44316",
+    "timeMs": 4220
+  },
+  {
+    "cycle": 134,
+    "gasUsed": "44316",
+    "timeMs": 4162
+  },
+  {
+    "cycle": 135,
+    "gasUsed": "44304",
+    "timeMs": 4202
+  },
+  {
+    "cycle": 136,
+    "gasUsed": "44316",
+    "timeMs": 4199
+  },
+  {
+    "cycle": 137,
+    "gasUsed": "44316",
+    "timeMs": 4204
+  },
+  {
+    "cycle": 138,
+    "gasUsed": "44304",
+    "timeMs": 4373
+  },
+  {
+    "cycle": 139,
+    "gasUsed": "44316",
+    "timeMs": 4398
+  },
+  {
+    "cycle": 140,
+    "gasUsed": "44316",
+    "timeMs": 4186
+  },
+  {
+    "cycle": 141,
+    "gasUsed": "44316",
+    "timeMs": 4172
+  },
+  {
+    "cycle": 142,
+    "gasUsed": "44316",
+    "timeMs": 4209
+  },
+  {
+    "cycle": 143,
+    "gasUsed": "44316",
+    "timeMs": 4629
+  },
+  {
+    "cycle": 144,
+    "gasUsed": "44316",
+    "timeMs": 4219
+  },
+  {
+    "cycle": 145,
+    "gasUsed": "44316",
+    "timeMs": 4191
+  },
+  {
+    "cycle": 146,
+    "gasUsed": "44304",
+    "timeMs": 4161
+  },
+  {
+    "cycle": 147,
+    "gasUsed": "44316",
+    "timeMs": 4186
+  },
+  {
+    "cycle": 148,
+    "gasUsed": "44316",
+    "timeMs": 4192
+  },
+  {
+    "cycle": 149,
+    "gasUsed": "44316",
+    "timeMs": 4203
+  },
+  {
+    "cycle": 150,
+    "gasUsed": "44316",
+    "timeMs": 4188
+  },
+  {
+    "cycle": 151,
+    "gasUsed": "44316",
+    "timeMs": 4164
+  },
+  {
+    "cycle": 152,
+    "gasUsed": "44316",
+    "timeMs": 4179
+  },
+  {
+    "cycle": 153,
+    "gasUsed": "44316",
+    "timeMs": 4199
+  },
+  {
+    "cycle": 154,
+    "gasUsed": "44316",
+    "timeMs": 4208
+  },
+  {
+    "cycle": 155,
+    "gasUsed": "44304",
+    "timeMs": 4165
+  },
+  {
+    "cycle": 156,
+    "gasUsed": "44316",
+    "timeMs": 4180
+  },
+  {
+    "cycle": 157,
+    "gasUsed": "44316",
+    "timeMs": 4188
+  },
+  {
+    "cycle": 158,
+    "gasUsed": "44316",
+    "timeMs": 4205
+  },
+  {
+    "cycle": 159,
+    "gasUsed": "44316",
+    "timeMs": 4187
+  },
+  {
+    "cycle": 160,
+    "gasUsed": "44316",
+    "timeMs": 4176
+  },
+  {
+    "cycle": 161,
+    "gasUsed": "44316",
+    "timeMs": 4162
+  },
+  {
+    "cycle": 162,
+    "gasUsed": "44316",
+    "timeMs": 4197
+  },
+  {
+    "cycle": 163,
+    "gasUsed": "44316",
+    "timeMs": 4185
+  },
+  {
+    "cycle": 164,
+    "gasUsed": "44304",
+    "timeMs": 4173
+  },
+  {
+    "cycle": 165,
+    "gasUsed": "44316",
+    "timeMs": 4186
+  },
+  {
+    "cycle": 166,
+    "gasUsed": "44316",
+    "timeMs": 4162
+  },
+  {
+    "cycle": 167,
+    "gasUsed": "44304",
+    "timeMs": 4177
+  },
+  {
+    "cycle": 168,
+    "gasUsed": "44304",
+    "timeMs": 4179
+  },
+  {
+    "cycle": 169,
+    "gasUsed": "44316",
+    "timeMs": 4136
+  },
+  {
+    "cycle": 170,
+    "gasUsed": "44316",
+    "timeMs": 4189
+  },
+  {
+    "cycle": 171,
+    "gasUsed": "44304",
+    "timeMs": 4185
+  },
+  {
+    "cycle": 172,
+    "gasUsed": "44316",
+    "timeMs": 4256
+  },
+  {
+    "cycle": 173,
+    "gasUsed": "44304",
+    "timeMs": 4169
+  },
+  {
+    "cycle": 174,
+    "gasUsed": "44316",
+    "timeMs": 4206
+  },
+  {
+    "cycle": 175,
+    "gasUsed": "44316",
+    "timeMs": 4168
+  },
+  {
+    "cycle": 176,
+    "gasUsed": "44316",
+    "timeMs": 4183
+  },
+  {
+    "cycle": 177,
+    "gasUsed": "44316",
+    "timeMs": 4187
+  },
+  {
+    "cycle": 178,
+    "gasUsed": "44304",
+    "timeMs": 4191
+  },
+  {
+    "cycle": 179,
+    "gasUsed": "44304",
+    "timeMs": 4190
+  },
+  {
+    "cycle": 180,
+    "gasUsed": "44316",
+    "timeMs": 4184
+  },
+  {
+    "cycle": 181,
+    "gasUsed": "44316",
+    "timeMs": 4197
+  },
+  {
+    "cycle": 182,
+    "gasUsed": "44316",
+    "timeMs": 4183
+  },
+  {
+    "cycle": 183,
+    "gasUsed": "44316",
+    "timeMs": 4175
+  },
+  {
+    "cycle": 184,
+    "gasUsed": "44316",
+    "timeMs": 4170
+  },
+  {
+    "cycle": 185,
+    "gasUsed": "44316",
+    "timeMs": 4184
+  },
+  {
+    "cycle": 186,
+    "gasUsed": "44304",
+    "timeMs": 4179
+  },
+  {
+    "cycle": 187,
+    "gasUsed": "44316",
+    "timeMs": 4148
+  },
+  {
+    "cycle": 188,
+    "gasUsed": "44316",
+    "timeMs": 4142
+  },
+  {
+    "cycle": 189,
+    "gasUsed": "44316",
+    "timeMs": 4151
+  },
+  {
+    "cycle": 190,
+    "gasUsed": "44316",
+    "timeMs": 4168
+  },
+  {
+    "cycle": 191,
+    "gasUsed": "44316",
+    "timeMs": 4151
+  },
+  {
+    "cycle": 192,
+    "gasUsed": "44316",
+    "timeMs": 4189
+  },
+  {
+    "cycle": 193,
+    "gasUsed": "44316",
+    "timeMs": 4161
+  },
+  {
+    "cycle": 194,
+    "gasUsed": "44316",
+    "timeMs": 4146
+  },
+  {
+    "cycle": 195,
+    "gasUsed": "44304",
+    "timeMs": 4183
+  },
+  {
+    "cycle": 196,
+    "gasUsed": "44304",
+    "timeMs": 4194
+  },
+  {
+    "cycle": 197,
+    "gasUsed": "44316",
+    "timeMs": 4168
+  },
+  {
+    "cycle": 198,
+    "gasUsed": "44316",
+    "timeMs": 4178
+  },
+  {
+    "cycle": 199,
+    "gasUsed": "44316",
+    "timeMs": 4158
+  },
+  {
+    "cycle": 200,
+    "gasUsed": "44316",
+    "timeMs": 4201
+  },
+  {
+    "cycle": 201,
+    "gasUsed": "44316",
+    "timeMs": 4172
+  },
+  {
+    "cycle": 202,
+    "gasUsed": "44316",
+    "timeMs": 4180
+  },
+  {
+    "cycle": 203,
+    "gasUsed": "44292",
+    "timeMs": 4162
+  },
+  {
+    "cycle": 204,
+    "gasUsed": "44316",
+    "timeMs": 4169
+  },
+  {
+    "cycle": 205,
+    "gasUsed": "44316",
+    "timeMs": 4170
+  },
+  {
+    "cycle": 206,
+    "gasUsed": "44316",
+    "timeMs": 4184
+  },
+  {
+    "cycle": 207,
+    "gasUsed": "44316",
+    "timeMs": 4169
+  },
+  {
+    "cycle": 208,
+    "gasUsed": "44316",
+    "timeMs": 4200
+  },
+  {
+    "cycle": 209,
+    "gasUsed": "44316",
+    "timeMs": 4192
+  },
+  {
+    "cycle": 210,
+    "gasUsed": "44304",
+    "timeMs": 4207
+  },
+  {
+    "cycle": 211,
+    "gasUsed": "44316",
+    "timeMs": 4164
+  },
+  {
+    "cycle": 212,
+    "gasUsed": "44316",
+    "timeMs": 4158
+  },
+  {
+    "cycle": 213,
+    "gasUsed": "44304",
+    "timeMs": 4157
+  },
+  {
+    "cycle": 214,
+    "gasUsed": "44316",
+    "timeMs": 4168
+  },
+  {
+    "cycle": 215,
+    "gasUsed": "44304",
+    "timeMs": 4179
+  },
+  {
+    "cycle": 216,
+    "gasUsed": "44304",
+    "timeMs": 4198
+  },
+  {
+    "cycle": 217,
+    "gasUsed": "44316",
+    "timeMs": 4177
+  },
+  {
+    "cycle": 218,
+    "gasUsed": "44304",
+    "timeMs": 4158
+  },
+  {
+    "cycle": 219,
+    "gasUsed": "44316",
+    "timeMs": 4155
+  },
+  {
+    "cycle": 220,
+    "gasUsed": "44316",
+    "timeMs": 4162
+  },
+  {
+    "cycle": 221,
+    "gasUsed": "44316",
+    "timeMs": 4173
+  },
+  {
+    "cycle": 222,
+    "gasUsed": "44304",
+    "timeMs": 4174
+  },
+  {
+    "cycle": 223,
+    "gasUsed": "44316",
+    "timeMs": 4187
+  },
+  {
+    "cycle": 224,
+    "gasUsed": "44316",
+    "timeMs": 4170
+  },
+  {
+    "cycle": 225,
+    "gasUsed": "44316",
+    "timeMs": 4173
+  },
+  {
+    "cycle": 226,
+    "gasUsed": "44304",
+    "timeMs": 4209
+  },
+  {
+    "cycle": 227,
+    "gasUsed": "44316",
+    "timeMs": 4154
+  },
+  {
+    "cycle": 228,
+    "gasUsed": "44316",
+    "timeMs": 4297
+  },
+  {
+    "cycle": 229,
+    "gasUsed": "44304",
+    "timeMs": 4177
+  },
+  {
+    "cycle": 230,
+    "gasUsed": "44316",
+    "timeMs": 4173
+  },
+  {
+    "cycle": 231,
+    "gasUsed": "44316",
+    "timeMs": 4224
+  },
+  {
+    "cycle": 232,
+    "gasUsed": "44316",
+    "timeMs": 4217
+  },
+  {
+    "cycle": 233,
+    "gasUsed": "44316",
+    "timeMs": 4171
+  },
+  {
+    "cycle": 234,
+    "gasUsed": "44316",
+    "timeMs": 4175
+  },
+  {
+    "cycle": 235,
+    "gasUsed": "44304",
+    "timeMs": 4170
+  },
+  {
+    "cycle": 236,
+    "gasUsed": "44316",
+    "timeMs": 4168
+  },
+  {
+    "cycle": 237,
+    "gasUsed": "44316",
+    "timeMs": 5480
+  },
+  {
+    "cycle": 238,
+    "gasUsed": "44316",
+    "timeMs": 10921
+  },
+  {
+    "cycle": 239,
+    "gasUsed": "44316",
+    "timeMs": 4450
+  },
+  {
+    "cycle": 240,
+    "gasUsed": "44316",
+    "timeMs": 4180
+  },
+  {
+    "cycle": 241,
+    "gasUsed": "44292",
+    "timeMs": 4223
+  },
+  {
+    "cycle": 242,
+    "gasUsed": "44316",
+    "timeMs": 4190
+  },
+  {
+    "cycle": 243,
+    "gasUsed": "44316",
+    "timeMs": 4179
+  },
+  {
+    "cycle": 244,
+    "gasUsed": "44304",
+    "timeMs": 4203
+  },
+  {
+    "cycle": 245,
+    "gasUsed": "44304",
+    "timeMs": 4218
+  },
+  {
+    "cycle": 246,
+    "gasUsed": "44316",
+    "timeMs": 4189
+  },
+  {
+    "cycle": 247,
+    "gasUsed": "44316",
+    "timeMs": 4193
+  },
+  {
+    "cycle": 248,
+    "gasUsed": "44316",
+    "timeMs": 4178
+  },
+  {
+    "cycle": 249,
+    "gasUsed": "44316",
+    "timeMs": 4288
+  },
+  {
+    "cycle": 250,
+    "gasUsed": "44316",
+    "timeMs": 4177
+  },
+  {
+    "cycle": 251,
+    "gasUsed": "44304",
+    "timeMs": 4224
+  },
+  {
+    "cycle": 252,
+    "gasUsed": "44316",
+    "timeMs": 4193
+  },
+  {
+    "cycle": 253,
+    "gasUsed": "44316",
+    "timeMs": 4186
+  },
+  {
+    "cycle": 254,
+    "gasUsed": "44316",
+    "timeMs": 4200
+  },
+  {
+    "cycle": 255,
+    "gasUsed": "44316",
+    "timeMs": 4193
+  },
+  {
+    "cycle": 256,
+    "gasUsed": "44316",
+    "timeMs": 4266
+  },
+  {
+    "cycle": 257,
+    "gasUsed": "44316",
+    "timeMs": 4213
+  },
+  {
+    "cycle": 258,
+    "gasUsed": "44316",
+    "timeMs": 4290
+  },
+  {
+    "cycle": 259,
+    "gasUsed": "44316",
+    "timeMs": 4198
+  },
+  {
+    "cycle": 260,
+    "gasUsed": "44316",
+    "timeMs": 4297
+  },
+  {
+    "cycle": 261,
+    "gasUsed": "44316",
+    "timeMs": 4218
+  },
+  {
+    "cycle": 262,
+    "gasUsed": "44316",
+    "timeMs": 4253
+  },
+  {
+    "cycle": 263,
+    "gasUsed": "44316",
+    "timeMs": 4187
+  },
+  {
+    "cycle": 264,
+    "gasUsed": "44316",
+    "timeMs": 4212
+  },
+  {
+    "cycle": 265,
+    "gasUsed": "44292",
+    "timeMs": 4215
+  },
+  {
+    "cycle": 266,
+    "gasUsed": "44316",
+    "timeMs": 4174
+  },
+  {
+    "cycle": 267,
+    "gasUsed": "44316",
+    "timeMs": 4197
+  },
+  {
+    "cycle": 268,
+    "gasUsed": "44316",
+    "timeMs": 4202
+  },
+  {
+    "cycle": 269,
+    "gasUsed": "44316",
+    "timeMs": 4343
+  },
+  {
+    "cycle": 270,
+    "gasUsed": "44316",
+    "timeMs": 4170
+  },
+  {
+    "cycle": 271,
+    "gasUsed": "44316",
+    "timeMs": 4185
+  },
+  {
+    "cycle": 272,
+    "gasUsed": "44316",
+    "timeMs": 4193
+  },
+  {
+    "cycle": 273,
+    "gasUsed": "44304",
+    "timeMs": 4202
+  },
+  {
+    "cycle": 274,
+    "gasUsed": "44316",
+    "timeMs": 4185
+  },
+  {
+    "cycle": 275,
+    "gasUsed": "44304",
+    "timeMs": 4200
+  },
+  {
+    "cycle": 276,
+    "gasUsed": "44304",
+    "timeMs": 4210
+  },
+  {
+    "cycle": 277,
+    "gasUsed": "44316",
+    "timeMs": 4161
+  },
+  {
+    "cycle": 278,
+    "gasUsed": "44304",
+    "timeMs": 4222
+  },
+  {
+    "cycle": 279,
+    "gasUsed": "44316",
+    "timeMs": 4279
+  },
+  {
+    "cycle": 280,
+    "gasUsed": "44316",
+    "timeMs": 4194
+  },
+  {
+    "cycle": 281,
+    "gasUsed": "44316",
+    "timeMs": 4305
+  },
+  {
+    "cycle": 282,
+    "gasUsed": "44316",
+    "timeMs": 4226
+  },
+  {
+    "cycle": 283,
+    "gasUsed": "44316",
+    "timeMs": 4195
+  },
+  {
+    "cycle": 284,
+    "gasUsed": "44292",
+    "timeMs": 4190
+  },
+  {
+    "cycle": 285,
+    "gasUsed": "44304",
+    "timeMs": 4202
+  },
+  {
+    "cycle": 286,
+    "gasUsed": "44316",
+    "timeMs": 4205
+  },
+  {
+    "cycle": 287,
+    "gasUsed": "44304",
+    "timeMs": 4220
+  },
+  {
+    "cycle": 288,
+    "gasUsed": "44304",
+    "timeMs": 4206
+  },
+  {
+    "cycle": 289,
+    "gasUsed": "44316",
+    "timeMs": 4179
+  },
+  {
+    "cycle": 290,
+    "gasUsed": "44316",
+    "timeMs": 4194
+  },
+  {
+    "cycle": 291,
+    "gasUsed": "44316",
+    "timeMs": 4311
+  },
+  {
+    "cycle": 292,
+    "gasUsed": "44316",
+    "timeMs": 4191
+  },
+  {
+    "cycle": 293,
+    "gasUsed": "44316",
+    "timeMs": 4194
+  },
+  {
+    "cycle": 294,
+    "gasUsed": "44304",
+    "timeMs": 4175
+  },
+  {
+    "cycle": 295,
+    "gasUsed": "44316",
+    "timeMs": 4216
+  },
+  {
+    "cycle": 296,
+    "gasUsed": "44316",
+    "timeMs": 4220
+  },
+  {
+    "cycle": 297,
+    "gasUsed": "44304",
+    "timeMs": 4208
+  },
+  {
+    "cycle": 298,
+    "gasUsed": "44316",
+    "timeMs": 4302
+  },
+  {
+    "cycle": 299,
+    "gasUsed": "44316",
+    "timeMs": 4178
+  },
+  {
+    "cycle": 300,
+    "gasUsed": "44316",
+    "timeMs": 4191
+  },
+  {
+    "cycle": 301,
+    "gasUsed": "44316",
+    "timeMs": 4212
+  },
+  {
+    "cycle": 302,
+    "gasUsed": "44316",
+    "timeMs": 4327
+  },
+  {
+    "cycle": 303,
+    "gasUsed": "44316",
+    "timeMs": 4200
+  },
+  {
+    "cycle": 304,
+    "gasUsed": "44316",
+    "timeMs": 4233
+  },
+  {
+    "cycle": 305,
+    "gasUsed": "44304",
+    "timeMs": 4216
+  },
+  {
+    "cycle": 306,
+    "gasUsed": "44316",
+    "timeMs": 4225
+  },
+  {
+    "cycle": 307,
+    "gasUsed": "44316",
+    "timeMs": 4233
+  },
+  {
+    "cycle": 308,
+    "gasUsed": "44304",
+    "timeMs": 4185
+  },
+  {
+    "cycle": 309,
+    "gasUsed": "44316",
+    "timeMs": 4212
+  },
+  {
+    "cycle": 310,
+    "gasUsed": "44316",
+    "timeMs": 4234
+  },
+  {
+    "cycle": 311,
+    "gasUsed": "44304",
+    "timeMs": 4193
+  },
+  {
+    "cycle": 312,
+    "gasUsed": "44316",
+    "timeMs": 4312
+  },
+  {
+    "cycle": 313,
+    "gasUsed": "44316",
+    "timeMs": 4226
+  },
+  {
+    "cycle": 314,
+    "gasUsed": "44316",
+    "timeMs": 4201
+  },
+  {
+    "cycle": 315,
+    "gasUsed": "44316",
+    "timeMs": 4198
+  },
+  {
+    "cycle": 316,
+    "gasUsed": "44304",
+    "timeMs": 4414
+  },
+  {
+    "cycle": 317,
+    "gasUsed": "44304",
+    "timeMs": 4187
+  },
+  {
+    "cycle": 318,
+    "gasUsed": "44304",
+    "timeMs": 4189
+  },
+  {
+    "cycle": 319,
+    "gasUsed": "44316",
+    "timeMs": 4215
+  },
+  {
+    "cycle": 320,
+    "gasUsed": "44316",
+    "timeMs": 4208
+  },
+  {
+    "cycle": 321,
+    "gasUsed": "44316",
+    "timeMs": 4200
+  },
+  {
+    "cycle": 322,
+    "gasUsed": "44316",
+    "timeMs": 4239
+  },
+  {
+    "cycle": 323,
+    "gasUsed": "44280",
+    "timeMs": 4200
+  },
+  {
+    "cycle": 324,
+    "gasUsed": "44316",
+    "timeMs": 4199
+  },
+  {
+    "cycle": 325,
+    "gasUsed": "44316",
+    "timeMs": 4215
+  },
+  {
+    "cycle": 326,
+    "gasUsed": "44316",
+    "timeMs": 4176
+  },
+  {
+    "cycle": 327,
+    "gasUsed": "44316",
+    "timeMs": 4194
+  },
+  {
+    "cycle": 328,
+    "gasUsed": "44316",
+    "timeMs": 4213
+  },
+  {
+    "cycle": 329,
+    "gasUsed": "44304",
+    "timeMs": 4329
+  },
+  {
+    "cycle": 330,
+    "gasUsed": "44316",
+    "timeMs": 4183
+  },
+  {
+    "cycle": 331,
+    "gasUsed": "44304",
+    "timeMs": 4263
+  },
+  {
+    "cycle": 332,
+    "gasUsed": "44316",
+    "timeMs": 4203
+  },
+  {
+    "cycle": 333,
+    "gasUsed": "44316",
+    "timeMs": 4196
+  },
+  {
+    "cycle": 334,
+    "gasUsed": "44316",
+    "timeMs": 4290
+  },
+  {
+    "cycle": 335,
+    "gasUsed": "44316",
+    "timeMs": 4309
+  },
+  {
+    "cycle": 336,
+    "gasUsed": "44316",
+    "timeMs": 4211
+  },
+  {
+    "cycle": 337,
+    "gasUsed": "44316",
+    "timeMs": 4320
+  },
+  {
+    "cycle": 338,
+    "gasUsed": "44304",
+    "timeMs": 4178
+  },
+  {
+    "cycle": 339,
+    "gasUsed": "44304",
+    "timeMs": 4217
+  },
+  {
+    "cycle": 340,
+    "gasUsed": "44304",
+    "timeMs": 4197
+  },
+  {
+    "cycle": 341,
+    "gasUsed": "44316",
+    "timeMs": 4254
+  },
+  {
+    "cycle": 342,
+    "gasUsed": "44316",
+    "timeMs": 4271
+  },
+  {
+    "cycle": 343,
+    "gasUsed": "44316",
+    "timeMs": 4205
+  },
+  {
+    "cycle": 344,
+    "gasUsed": "44316",
+    "timeMs": 4217
+  },
+  {
+    "cycle": 345,
+    "gasUsed": "44316",
+    "timeMs": 4205
+  },
+  {
+    "cycle": 346,
+    "gasUsed": "44316",
+    "timeMs": 4194
+  },
+  {
+    "cycle": 347,
+    "gasUsed": "44316",
+    "timeMs": 4192
+  },
+  {
+    "cycle": 348,
+    "gasUsed": "44316",
+    "timeMs": 4302
+  },
+  {
+    "cycle": 349,
+    "gasUsed": "44316",
+    "timeMs": 4219
+  },
+  {
+    "cycle": 350,
+    "gasUsed": "44316",
+    "timeMs": 4210
+  },
+  {
+    "cycle": 351,
+    "gasUsed": "44316",
+    "timeMs": 4197
+  },
+  {
+    "cycle": 352,
+    "gasUsed": "44316",
+    "timeMs": 4272
+  },
+  {
+    "cycle": 353,
+    "gasUsed": "44316",
+    "timeMs": 4284
+  },
+  {
+    "cycle": 354,
+    "gasUsed": "44316",
+    "timeMs": 4194
+  },
+  {
+    "cycle": 355,
+    "gasUsed": "44304",
+    "timeMs": 4186
+  },
+  {
+    "cycle": 356,
+    "gasUsed": "44304",
+    "timeMs": 183
+  },
+  {
+    "cycle": 357,
+    "gasUsed": "44316",
+    "timeMs": 4200
+  },
+  {
+    "cycle": 358,
+    "gasUsed": "44292",
+    "timeMs": 4179
+  },
+  {
+    "cycle": 359,
+    "gasUsed": "44316",
+    "timeMs": 4224
+  },
+  {
+    "cycle": 360,
+    "gasUsed": "44316",
+    "timeMs": 4200
+  },
+  {
+    "cycle": 361,
+    "gasUsed": "44316",
+    "timeMs": 4253
+  },
+  {
+    "cycle": 362,
+    "gasUsed": "44316",
+    "timeMs": 4295
+  },
+  {
+    "cycle": 363,
+    "gasUsed": "44316",
+    "timeMs": 4184
+  },
+  {
+    "cycle": 364,
+    "gasUsed": "44304",
+    "timeMs": 4192
+  },
+  {
+    "cycle": 365,
+    "gasUsed": "44304",
+    "timeMs": 4210
+  },
+  {
+    "cycle": 366,
+    "gasUsed": "44304",
+    "timeMs": 4302
+  },
+  {
+    "cycle": 367,
+    "gasUsed": "44316",
+    "timeMs": 4167
+  },
+  {
+    "cycle": 368,
+    "gasUsed": "44316",
+    "timeMs": 4298
+  },
+  {
+    "cycle": 369,
+    "gasUsed": "44304",
+    "timeMs": 4193
+  },
+  {
+    "cycle": 370,
+    "gasUsed": "44304",
+    "timeMs": 4252
+  },
+  {
+    "cycle": 371,
+    "gasUsed": "44304",
+    "timeMs": 4192
+  },
+  {
+    "cycle": 372,
+    "gasUsed": "44316",
+    "timeMs": 4184
+  },
+  {
+    "cycle": 373,
+    "gasUsed": "44304",
+    "timeMs": 4177
+  },
+  {
+    "cycle": 374,
+    "gasUsed": "44292",
+    "timeMs": 4184
+  },
+  {
+    "cycle": 375,
+    "gasUsed": "44304",
+    "timeMs": 4214
+  },
+  {
+    "cycle": 376,
+    "gasUsed": "44316",
+    "timeMs": 4213
+  },
+  {
+    "cycle": 377,
+    "gasUsed": "44316",
+    "timeMs": 4297
+  },
+  {
+    "cycle": 378,
+    "gasUsed": "44316",
+    "timeMs": 4177
+  },
+  {
+    "cycle": 379,
+    "gasUsed": "44292",
+    "timeMs": 4177
+  },
+  {
+    "cycle": 380,
+    "gasUsed": "44304",
+    "timeMs": 4179
+  },
+  {
+    "cycle": 381,
+    "gasUsed": "44316",
+    "timeMs": 4229
+  },
+  {
+    "cycle": 382,
+    "gasUsed": "44316",
+    "timeMs": 4287
+  },
+  {
+    "cycle": 383,
+    "gasUsed": "44316",
+    "timeMs": 4244
+  },
+  {
+    "cycle": 384,
+    "gasUsed": "44316",
+    "timeMs": 4171
+  },
+  {
+    "cycle": 385,
+    "gasUsed": "44316",
+    "timeMs": 4224
+  },
+  {
+    "cycle": 386,
+    "gasUsed": "44316",
+    "timeMs": 4183
+  },
+  {
+    "cycle": 387,
+    "gasUsed": "44304",
+    "timeMs": 4203
+  },
+  {
+    "cycle": 388,
+    "gasUsed": "44316",
+    "timeMs": 4181
+  },
+  {
+    "cycle": 389,
+    "gasUsed": "44316",
+    "timeMs": 4192
+  },
+  {
+    "cycle": 390,
+    "gasUsed": "44316",
+    "timeMs": 4178
+  },
+  {
+    "cycle": 391,
+    "gasUsed": "44316",
+    "timeMs": 4181
+  },
+  {
+    "cycle": 392,
+    "gasUsed": "44316",
+    "timeMs": 4227
+  },
+  {
+    "cycle": 393,
+    "gasUsed": "44304",
+    "timeMs": 4187
+  },
+  {
+    "cycle": 394,
+    "gasUsed": "44304",
+    "timeMs": 4197
+  },
+  {
+    "cycle": 395,
+    "gasUsed": "44316",
+    "timeMs": 4203
+  },
+  {
+    "cycle": 396,
+    "gasUsed": "44304",
+    "timeMs": 4212
+  },
+  {
+    "cycle": 397,
+    "gasUsed": "44316",
+    "timeMs": 4229
+  },
+  {
+    "cycle": 398,
+    "gasUsed": "44316",
+    "timeMs": 4197
+  },
+  {
+    "cycle": 399,
+    "gasUsed": "44316",
+    "timeMs": 4192
+  },
+  {
+    "cycle": 400,
+    "gasUsed": "44316",
+    "timeMs": 4176
+  }
+]
